@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <title>Turistički vodič – Zenica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="vrh">
+
+    <!-- Zaglavlje i navigacija (Flexbox) -->
+    <header class="zaglavlje">
+        <div class="kontejner zaglavlje-sadrzaj">
+            <a href="#vrh" class="logo">
+                <span class="logo-oznaka">Z</span>
+                <span class="logo-tekst">
+                    <strong>Zenica</strong>
+                    <small>Turistički vodič</small>
+                </span>
+            </a>
+
+            <nav class="navigacija">
+                <ul>
+                    <li><a href="#o-gradu">O gradu</a></li>
+                    <li><a href="#galerija">Galerija</a></li>
+                    <li><a href="#preporuke">Preporuke</a></li>
+                    <li><a href="#plan">Plan obilaska</a></li>
+                    <li><a href="#znamenitosti">Znamenitosti</a></li>
+                    <li><a href="#linkovi">Linkovi</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero sekcija (Grid) -->
+        <section class="hero">
+            <div class="kontejner hero-grid">
+                <div>
+                    <p class="nadnaslov nadnaslov-svijetli">Centralna Bosna i Hercegovina</p>
+                    <h1>Zenica</h1>
+                    <p class="slogan">Grad na rijeci Bosni</p>
+                    <p class="hero-tekst">
+                        Kratki turistički vodič kroz grad zelenih brda, bogate historije,
+                        sporta, kulture i iskrenog bosanskog gostoprimstva.
+                    </p>
+                    <div class="hero-dugmad">
+                        <a href="#plan" class="dugme dugme-zlatno">Plan za jedan dan</a>
+                        <a href="#znamenitosti" class="dugme dugme-okvir">Znamenitosti</a>
+                    </div>
+                </div>
+
+                <figure class="hero-slika">
+                    <img src="images/zenica_panorama.jpg" alt="Panorama grada Zenice okruženog brdima">
+                    <figcaption>Panorama Zenice u dolini rijeke Bosne</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- O gradu (Block) -->
+        <section id="o-gradu" class="sekcija krem-svijetla">
+            <div class="kontejner">
+                <p class="nadnaslov">Upoznajte grad</p>
+                <h2>Spoj tradicije, kulture i prirode</h2>
+                <p>
+                    Zenica je jedan od najvećih gradova u Bosni i Hercegovini i administrativni
+                    centar Zeničko-dobojskog kantona. Smještena je u centralnom dijelu zemlje, u
+                    plodnoj dolini rijeke Bosne, oko 70 kilometara sjeverozapadno od Sarajeva.
+                </p>
+                <p>
+                    Grad je poznat po svojoj dugoj industrijskoj tradiciji i željezari, ali i po
+                    snažnom sportskom duhu. Stadion Bilino polje dom je nogometnog kluba Čelik i
+                    čest domaćin utakmica reprezentacije Bosne i Hercegovine, dok kulturni život
+                    predvodi Bosansko narodno pozorište Zenica.
+                </p>
+                <p>
+                    Historija ovog kraja seže još u srednji vijek, o čemu najbolje svjedoči
+                    srednjovjekovna tvrđava Vranduk nadomak grada. Tokom osmanskog i austrougarskog
+                    perioda grad se širio uz rijeku Bosnu, a u 20. stoljeću doživio je snažan urbani
+                    razvoj.
+                </p>
+                <p>
+                    Zenicu vrijedi posjetiti zbog opuštenih šetnji Kamberovića poljem, svježeg zraka
+                    na izletištu Smetovi, ukusne tradicionalne hrane i prijateljske atmosfere po
+                    kojoj je grad prepoznatljiv.
+                </p>
+            </div>
+        </section>
+
+        <!-- Galerija slika (Grid) -->
+        <section id="galerija" class="sekcija zelena-svijetla">
+            <div class="kontejner">
+                <p class="nadnaslov">Foto šetnja</p>
+                <h2>Najpoznatiji prizori Zenice</h2>
+
+                <div class="galerija-grid">
+                    <figure class="slika-kartica">
+                        <img src="images/vranduk.jpg" alt="Zidine srednjovjekovne tvrđave Vranduk i okolna brda">
+                        <figcaption>Tvrđava Vranduk iznad rijeke Bosne</figcaption>
+                    </figure>
+                    <figure class="slika-kartica">
+                        <img src="images/bilino_polje.jpg" alt="Stadion Bilino polje pod reflektorima tokom utakmice BiH – Njemačka">
+                        <figcaption>Stadion Bilino polje (BiH – Njemačka)</figcaption>
+                    </figure>
+                    <figure class="slika-kartica">
+                        <img src="images/carsijska_dzamija.jpg" alt="Čaršijska džamija u centru Zenice">
+                        <figcaption>Čaršijska (Sultan Ahmedova) džamija</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lista preporuka (ul + Grid) -->
+        <section id="preporuke" class="sekcija krem-tamna">
+            <div class="kontejner">
+                <p class="nadnaslov">Preporuke</p>
+                <h2>Šta ne trebate propustiti</h2>
+
+                <ul class="preporuke-grid">
+                    <li class="kartica">
+                        <h3>Tradicionalna hrana</h3>
+                        <p>Ćevapi u somunu, domaća pita ispod sača, begova čorba i tufahije u lokalnim restoranima.</p>
+                    </li>
+                    <li class="kartica">
+                        <h3>Tvrđava Vranduk</h3>
+                        <p>Srednjovjekovna tvrđava iznad rijeke Bosne s muzejskom postavkom i lijepim pogledom.</p>
+                    </li>
+                    <li class="kartica">
+                        <h3>Kamberovića polje</h3>
+                        <p>Zeleni gradski park uz rijeku Bosnu, idealan za šetnju, sport i odmor na otvorenom.</p>
+                    </li>
+                    <li class="kartica">
+                        <h3>Izletište Smetovi</h3>
+                        <p>Planinsko izletište udaljeno oko 8 km od grada s čistim zrakom i pogledom na cijelu Zenicu.</p>
+                    </li>
+                    <li class="kartica">
+                        <h3>Sport i Bilino polje</h3>
+                        <p>Posjeta poznatom nogometnom stadionu i upoznavanje s tradicijom NK Čelik.</p>
+                    </li>
+                    <li class="kartica">
+                        <h3>Kultura i manifestacije</h3>
+                        <p>Čimburijada prvog dana proljeća, Zeničko proljeće, Festival bh. drame i predstave u BNP-u.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Plan jednodnevnog obilaska (ol + Block) -->
+        <section id="plan" class="sekcija tamno-zelena">
+            <div class="kontejner">
+                <p class="nadnaslov nadnaslov-svijetli">Jedan dan u gradu</p>
+                <h2>Plan jednodnevnog obilaska</h2>
+
+                <ol class="plan-lista">
+                    <li><strong>09:00 – Doručak i kafa u Staroj čaršiji:</strong> Počnite dan uz bosansku kafu i toplu pitu ili somun.</li>
+                    <li><strong>10:00 – Čaršijska džamija i centar:</strong> Lagana šetnja pješačkom zonom i razgledanje centra grada.</li>
+                    <li><strong>11:00 – Muzej grada Zenice:</strong> Upoznajte arheološku, historijsku i etnološku zbirku.</li>
+                    <li><strong>12:30 – Izlet na tvrđavu Vranduk:</strong> Kratka vožnja sjeverno od grada i obilazak stare tvrđave.</li>
+                    <li><strong>14:30 – Ručak u gradu:</strong> Povratak u Zenicu i ručak uz tradicionalna bosanska jela.</li>
+                    <li><strong>16:00 – Kamberovića polje ili Smetovi:</strong> Popodnevna šetnja uz rijeku Bosnu ili odlazak na izletište.</li>
+                    <li><strong>19:30 – Večera i BNP Zenica:</strong> Završite dan večerom u centru i predstavom u pozorištu.</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Tabela znamenitosti (thead + tbody) -->
+        <section id="znamenitosti" class="sekcija krem-svijetla">
+            <div class="kontejner">
+                <p class="nadnaslov">Pregled lokacija</p>
+                <h2>Znamenitosti i manifestacije</h2>
+                <p class="napomena">Napomena: Radno vrijeme i datumi održavanja manifestacija su okvirni.</p>
+
+                <table class="tabela">
+                    <thead>
+                        <tr>
+                            <th>Naziv</th>
+                            <th>Lokacija</th>
+                            <th>Radno vrijeme / Datum</th>
+                            <th>Kratki opis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Tvrđava Vranduk</td>
+                            <td>Vranduk (cca 10 km od centra)</td>
+                            <td>Uto – Ned: 09:00 – 17:00</td>
+                            <td>Srednjovjekovna kamena tvrđava iznad rijeke Bosne s muzejskom postavkom.</td>
+                        </tr>
+                        <tr>
+                            <td>Muzej grada Zenice</td>
+                            <td>Muhameda Seida Serdarevića 8</td>
+                            <td>Pon – Pet: 08:00 – 16:00</td>
+                            <td>Glavna muzejska ustanova grada s bogatim historijskim i etnološkim zbirkama.</td>
+                        </tr>
+                        <tr>
+                            <td>Bosansko narodno pozorište</td>
+                            <td>Trg Bosne i Hercegovine 3</td>
+                            <td>Prema repertoaru (19:30)</td>
+                            <td>Jedna od najznačajnijih pozorišnih kuća u BiH, osnovana 1950. godine.</td>
+                        </tr>
+                        <tr>
+                            <td>Čaršijska džamija</td>
+                            <td>Trg Alije Izetbegovića</td>
+                            <td>Otvoreno za vrijeme namaza</td>
+                            <td>Poznata i kao Sultan Ahmedova džamija, simbol starog dijela grada.</td>
+                        </tr>
+                        <tr>
+                            <td>Stadion Bilino polje</td>
+                            <td>Bulevar Kulina bana bb</td>
+                            <td>Tokom sportskih događaja</td>
+                            <td>Čuveni nogometni stadion, dom NK Čelik i reprezentacije BiH.</td>
+                        </tr>
+                        <tr>
+                            <td>Kamberovića polje</td>
+                            <td>Uz rijeku Bosnu, centar</td>
+                            <td>Otvoreno 0 – 24</td>
+                            <td>Veliki gradski park i rekreaciona zona s šetalištima i sportskim terenima.</td>
+                        </tr>
+                        <tr>
+                            <td>Izletište Smetovi</td>
+                            <td>Planina Smetovi (cca 8 km)</td>
+                            <td>Otvoreno 0 – 24</td>
+                            <td>Omiljeno izletište s čistim zrakom, stazama i pogledom na grad.</td>
+                        </tr>
+                        <tr>
+                            <td>Čimburijada</td>
+                            <td>Kamberovića polje</td>
+                            <td>21. mart</td>
+                            <td>Tradicionalna manifestacija kojom se obilježava prvi dan proljeća.</td>
+                        </tr>
+                        <tr>
+                            <td>Zeničko proljeće</td>
+                            <td>Razne lokacije u gradu</td>
+                            <td>Mart – april</td>
+                            <td>Kulturna manifestacija s izložbama, koncertima i književnim večerima.</td>
+                        </tr>
+                        <tr>
+                            <td>Festival bh. drame</td>
+                            <td>BNP Zenica</td>
+                            <td>Maj / juni (okvirno)</td>
+                            <td>Teatarski festival posvećen domaćoj dramskoj produkciji.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Korisni linkovi (Grid) -->
+        <section id="linkovi" class="sekcija zelena-svijetla">
+            <div class="kontejner">
+                <p class="nadnaslov">Više informacija</p>
+                <h2>Korisni linkovi</h2>
+
+                <div class="linkovi-grid">
+                    <a class="link-kartica" href="https://zenica.ba" target="_blank" rel="noopener noreferrer">
+                        <span class="link-domen">zenica.ba</span>
+                        <strong>Grad Zenica</strong>
+                        <span>Zvanična stranica gradske uprave i novosti.</span>
+                    </a>
+                    <a class="link-kartica" href="https://turistickazajednicazdk.ba" target="_blank" rel="noopener noreferrer">
+                        <span class="link-domen">turistickazajednicazdk.ba</span>
+                        <strong>Turistička zajednica ZDK</strong>
+                        <span>Turistička ponuda i izleti kantona.</span>
+                    </a>
+                    <a class="link-kartica" href="https://zemuzej.ba" target="_blank" rel="noopener noreferrer">
+                        <span class="link-domen">zemuzej.ba</span>
+                        <strong>Muzej grada Zenice</strong>
+                        <span>Izložbe, zbirke i tvrđava Vranduk.</span>
+                    </a>
+                    <a class="link-kartica" href="https://bnp.ba" target="_blank" rel="noopener noreferrer">
+                        <span class="link-domen">bnp.ba</span>
+                        <strong>BNP Zenica</strong>
+                        <span>Repertoar predstava i informacije o ulaznicama.</span>
+                    </a>
+                    <a class="link-kartica" href="https://www.google.com/maps/place/Zenica" target="_blank" rel="noopener noreferrer">
+                        <span class="link-domen">google.com/maps</span>
+                        <strong>Zenica na mapi</strong>
+                        <span>Lokacija grada i putevi na Google mapama.</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Kontakt i podnožje (Flexbox) -->
+    <footer id="kontakt" class="podnozje">
+        <div class="kontejner podnozje-sadrzaj">
+            <div class="kontakt-uvod">
+                <p class="nadnaslov nadnaslov-svijetli">Kontakt</p>
+                <h2>Podaci o autoru</h2>
+                <p>Turistički vodič izrađen u sklopu projektne zadaće iz web tehnologija.</p>
+            </div>
+
+            <div class="kontakt-kartica">
+                <h3>Imran Tahmiščija</h3>
+                <address>
+                    <p><strong>Broj indeksa:</strong> 678</p>
+                    <p><strong>E-mail:</strong> <a href="mailto:imran.tahmiscija.26@size.ba">imran.tahmiscija.26@size.ba</a></p>
+                    <p><strong>Grad:</strong> Zenica, Bosna i Hercegovina</p>
+                </address>
+                <div class="mreze">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="kontejner podnozje-dno">
+            <a href="#vrh" class="na-vrh">&uarr; Nazad na vrh</a>
+        </div>
+    </footer>
+
+</body>
+</html>

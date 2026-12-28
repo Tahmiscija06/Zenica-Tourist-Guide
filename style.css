@@ -1,0 +1,512 @@
+/* Osnovna podešavanja (samo za desktop prikaz) */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #fbf8f1;
+    color: #1d2a25;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #12382f;
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 18px;
+}
+
+h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 14px;
+}
+
+a {
+    color: inherit;
+}
+
+/* BLOCK raspored: centralni desktop kontejner i sekcije */
+.kontejner {
+    display: block;
+    width: 1080px;
+    margin: 0 auto;
+}
+
+.sekcija {
+    display: block;
+    padding: 55px 0;
+}
+
+.krem-svijetla {
+    background-color: #fbf8f1;
+}
+
+.krem-tamna {
+    background-color: #f2eadc;
+}
+
+.zelena-svijetla {
+    background-color: #eef2ea;
+}
+
+.tamno-zelena {
+    background-color: #12382f;
+    color: #f7f1e5;
+}
+
+.tamno-zelena h2 {
+    color: #fffaf0;
+}
+
+.nadnaslov {
+    margin-bottom: 8px;
+    color: #a84f26;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.nadnaslov-svijetli {
+    color: #e7b25c;
+}
+
+/* FLEXBOX raspored: zaglavlje i navigacija */
+.zaglavlje {
+    background-color: #fbf8f1;
+    border-bottom: 1px solid #dfd8ca;
+    padding: 16px 0;
+}
+
+.zaglavlje-sadrzaj {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #12382f;
+}
+
+.logo-oznaka {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #12382f;
+    color: #fff8ea;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo-tekst {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.logo-tekst strong {
+    font-family: Georgia, serif;
+    font-size: 20px;
+}
+
+.logo-tekst small {
+    color: #58665f;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.navigacija ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navigacija a {
+    color: #2c3c35;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+}
+
+.navigacija a:hover {
+    color: #a84f26;
+    border-bottom-color: #c7683c;
+}
+
+/* Hero sekcija (Grid) */
+.hero {
+    background-color: #12382f;
+    color: #fffaf0;
+    padding: 60px 0;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero h1 {
+    color: #fffaf0;
+    font-size: 72px;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.slogan {
+    color: #e7b25c;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-style: italic;
+    margin-bottom: 18px;
+}
+
+.hero-tekst {
+    color: #e6dfd0;
+    font-size: 17px;
+    margin-bottom: 24px;
+}
+
+.hero-dugmad {
+    display: flex;
+    gap: 12px;
+}
+
+.dugme {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.dugme-zlatno {
+    background-color: #e7b25c;
+    color: #0d2a24;
+}
+
+.dugme-zlatno:hover {
+    background-color: #f3c87f;
+}
+
+.dugme-okvir {
+    border: 1px solid #d9d0be;
+    color: #fffaf0;
+}
+
+.dugme-okvir:hover {
+    background-color: #1c4c40;
+}
+
+.hero-slika {
+    margin: 0;
+    padding: 10px;
+    border-radius: 18px;
+    background-color: #fffdf8;
+    color: #58665f;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+}
+
+.hero-slika img {
+    display: block;
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.hero-slika figcaption {
+    margin-top: 8px;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* O gradu */
+#o-gradu p {
+    max-width: 900px;
+}
+
+/* Galerija slika (Grid) */
+.galerija-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.slika-kartica {
+    margin: 0;
+    padding: 10px;
+    background-color: #fffdf8;
+    border: 1px solid #d7e0d4;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(18, 56, 47, 0.08);
+}
+
+.slika-kartica img {
+    display: block;
+    width: 100%;
+    height: 215px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.slika-kartica figcaption {
+    margin-top: 10px;
+    color: #12382f;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Lista preporuka (Grid) */
+.preporuke-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.kartica {
+    background-color: #fffdf8;
+    border: 1px solid #e2d8c5;
+    border-top: 4px solid #c7683c;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 6px 16px rgba(18, 56, 47, 0.06);
+}
+
+.kartica p {
+    margin-bottom: 0;
+    color: #46544e;
+    font-size: 15px;
+}
+
+/* Plan jednodnevnog obilaska */
+.plan-lista {
+    margin: 0;
+    padding-left: 24px;
+    max-width: 860px;
+}
+
+.plan-lista li {
+    background-color: #19473c;
+    border: 1px solid #2b6254;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    color: #f3ede0;
+}
+
+.plan-lista li::marker {
+    color: #e7b25c;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.plan-lista strong {
+    color: #e7b25c;
+}
+
+/* Tabela znamenitosti */
+.napomena {
+    font-size: 14px;
+    color: #58665f;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fffdf8;
+    border: 1px solid #d9d3c5;
+}
+
+.tabela thead {
+    background-color: #174a3e;
+    color: #fffaf0;
+}
+
+.tabela th,
+.tabela td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #e3ddd0;
+    text-align: left;
+    vertical-align: top;
+}
+
+.tabela tbody tr:nth-child(even) {
+    background-color: #f6f2e8;
+}
+
+.tabela tbody tr:hover {
+    background-color: #efe7d6;
+}
+
+/* Korisni linkovi (Grid) */
+.linkovi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.link-kartica {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 18px;
+    background-color: #fffdf8;
+    border: 1px solid #d4dfd2;
+    border-radius: 14px;
+    text-decoration: none;
+    color: #46544e;
+    font-size: 14px;
+}
+
+.link-kartica:hover {
+    border-color: #174a3e;
+    background-color: #f7faf6;
+}
+
+.link-domen {
+    color: #a84f26;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.link-kartica strong {
+    color: #12382f;
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+/* Kontakt i podnožje (Flexbox) */
+.podnozje {
+    background-color: #0d2a24;
+    color: #f7f1e5;
+    padding: 50px 0 24px;
+}
+
+.podnozje-sadrzaj {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.kontakt-uvod {
+    width: 420px;
+}
+
+.kontakt-uvod h2 {
+    color: #fffaf0;
+}
+
+.kontakt-uvod p {
+    color: #d8d1c2;
+}
+
+.kontakt-kartica {
+    width: 520px;
+    background-color: #153c33;
+    border: 1px solid #28574b;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.kontakt-kartica h3 {
+    color: #fffaf0;
+    font-size: 24px;
+    margin-bottom: 14px;
+}
+
+.kontakt-kartica address {
+    font-style: normal;
+}
+
+.kontakt-kartica address p {
+    margin-bottom: 8px;
+    color: #eee7d8;
+}
+
+.kontakt-kartica strong {
+    color: #e7b25c;
+}
+
+.kontakt-kartica a {
+    color: #fffaf0;
+    text-decoration: underline;
+}
+
+.mreze {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #28574b;
+}
+
+.mreze a {
+    display: inline-block;
+    padding: 7px 14px;
+    border: 1px solid #3c7365;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.mreze a:hover {
+    background-color: #21574a;
+}
+
+.podnozje-dno {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 30px;
+    padding-top: 16px;
+    border-top: 1px solid #214a40;
+}
+
+.na-vrh {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #e7b25c;
+    border-radius: 20px;
+    color: #fffaf0;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.na-vrh:hover {
+    background-color: #e7b25c;
+    color: #0d2a24;
+}
